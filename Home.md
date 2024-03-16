@@ -2,15 +2,15 @@ Welcome to the Projeto-Casos-de-Uso wiki!
 
 Minicurrículo:
 
-Felipe Carvalho, 19 anos
+Felipe Carvalho de Alencar, 19 anos
 
 Atualmente sou graduando do curso de Ciência da Computação na Mackenzie, estou a procura do meu primeiro estágio, para desenvolver minhas habilidades, e para obter novos conhecimentos. Sou bem extrovertido, responsável e organizado, e possuo uma boa comunicação e trabalho em equipe.
 
-Gabriel de Jesus, 20 anos 
+Gabriel de Jesus Silva Rodrigues, 20 anos 
 
 Sou graduando de Ciência da Computação, estou a procura de aprendizados para desenvolver minhas habilidades na área. Sou uma pessoa muito dedica, colaborativa e de fácil adaptação as mudanças.
 
-Matheus Sanavio, 23 anos
+Matheus Sanavio Francelino da Silva, 23 anos
 
 Olá,
 
